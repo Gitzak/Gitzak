@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Neural network banner</title>
+  <desc id="desc">A branching network of connected nodes.</desc>
+  <style>
+    svg { --surface: #0d1117; --border: #394650; --edge: #506052; --ink: #f0f6fc; --muted: #9caab8; --accent: #bef264; }
+    @media (prefers-color-scheme: light) {
+      svg { --surface: #f6f8fa; --border: #aeb8c2; --edge: #687e66; --ink: #1f2328; --muted: #485769; --accent: #42670a; }
+    }
+  </style>
+  <rect x="1" y="1" width="638" height="258" rx="22" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <g fill="none" stroke="var(--edge)" stroke-width="2">
+    <path id="upper" pathLength="100" d="M390 130 C430 130 428 70 465 70 S525 98 560 98"/>
+    <path id="lower" pathLength="100" d="M390 130 C430 130 428 190 465 190 S525 162 560 162"/>
+    <path d="M465 70 C505 70 520 162 560 162 M465 190 C505 190 520 98 560 98 M560 98 L605 130 L560 162"/>
+  </g>
+  <g fill="var(--surface)" stroke="var(--accent)" stroke-width="2">
+    <circle cx="390" cy="130" r="7"/>
+    <circle cx="465" cy="70" r="6"/>
+    <circle cx="465" cy="190" r="6"/>
+    <circle cx="560" cy="98" r="6"/>
+    <circle cx="560" cy="162" r="6"/>
+    <circle cx="605" cy="130" r="5"/>
+  </g>
+  <g fill="var(--accent)" opacity=".65">
+    <circle cx="430" cy="50" r="2"/>
+    <circle cx="524" cy="47" r="2"/>
+    <circle cx="530" cy="213" r="2.5"/>
+    <circle cx="590" cy="66" r="2"/>
+  </g>
+  <text x="34" y="122" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="var(--ink)">Your Name</text>
+  <text x="36" y="170" font-family="system-ui, sans-serif" font-size="32" fill="var(--muted)">Software Engineer</text>
+</svg>

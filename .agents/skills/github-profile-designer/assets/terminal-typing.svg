@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal typing banner</title>
+  <desc id="desc">A terminal displays the command git status.</desc>
+  <style>
+    svg { --surface: #0d1117; --border: #394650; --ink: #f0f6fc; --muted: #9caab8; --accent: #bef264; }
+    @media (prefers-color-scheme: light) {
+      svg { --surface: #f6f8fa; --border: #aeb8c2; --ink: #1f2328; --muted: #485769; --accent: #42670a; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: reveal 1.25s steps(10, end) .25s both; }
+      .caret { animation: advance 1.25s steps(10, end) .25s both; }
+    }
+    @keyframes reveal { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes advance { from { transform: translateX(-240px); } to { transform: translateX(0); } }
+  </style>
+  <defs>
+    <clipPath id="command-window">
+      <rect class="reveal" x="0" y="0" width="240" height="60"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="638" height="208" rx="22" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+  <path d="M2 68 H638" stroke="var(--border)" stroke-width="2"/>
+  <g fill="var(--muted)">
+    <circle cx="34" cy="35" r="4"/>
+    <circle cx="53" cy="35" r="4"/>
+    <circle cx="72" cy="35" r="4"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="40">
+    <text x="34" y="149" fill="var(--accent)">$</text>
+    <g transform="translate(76 106)" clip-path="url(#command-window)">
+      <text y="43" fill="var(--ink)" textLength="239" lengthAdjust="spacingAndGlyphs">git status</text>
+    </g>
+    <rect class="caret" x="321" y="115" width="4" height="42" rx="2" fill="var(--accent)"/>
+  </g>
+</svg>

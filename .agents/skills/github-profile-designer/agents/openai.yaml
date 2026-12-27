@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Profile Designer"
+  short_description: "Design and validate GitHub profile READMEs"
+  default_prompt: "Use $github-profile-designer to design and validate a GitHub profile README."
