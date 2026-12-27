@@ -38,6 +38,8 @@ for index, url in enumerate(urls):
         for key, value in list(element.attrib.items()):
             if "url(#" in value:
                 element.set(key, value.replace("url(#", f"url(#card{index}-"))
+            elif key in {"aria-labelledby", "aria-describedby"}:
+                element.set(key, " ".join(f"card{index}-{identifier}" for identifier in value.split()))
     root.append(source)
 # Put the calendar on the same canvas to guarantee an identical vertical gap.
 calendar = ET.fromstring(Path("assets/contributions.svg").read_text(encoding="utf-8"))

@@ -1,77 +1,49 @@
-<div align="center">
+# Zakaria Belrhali
 
-<img width="100%" alt="Zakaria Belrhali — Senior Full Stack Developer and Designer" src="./assets/profile-banner.svg" />
+**Senior Full Stack Developer & Designer**
 
-**Web applications · Mobile experiences · AI integrations**
-
-Based in Rabat, Morocco · 8+ years building digital products
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-BEF264?style=for-the-badge&logo=googlechrome&logoColor=0D1117)](https://zakariabelrhali.com)
-[![LinkedIn](./assets/linkedin-button.svg)](https://www.linkedin.com/in/zakaria-belrhali/)
-
-</div>
-
----
-
-### About me
-
-I'm a full stack developer and designer who connects product thinking, clean interfaces, and maintainable code. My core stack is **Laravel, React, Next.js, and TypeScript**, with a growing focus on integrating AI into useful applications.
-
-- **At work:** Senior Full Stack Developer at **Dial Technologies**, contributing to backend development, technical decisions, and application improvements.
-- **Product experience:** Built **CreaSouk**, a multi-vendor e-commerce SaaS platform with catalog, order, customer, and online payment features.
-- **Education:** Computer Engineering & Artificial Intelligence (G2IA), **Université Ibn Tofail · 2025–2026**.
-- **Exploring:** AI agents, RAG, MCP, and practical automation — alongside hands-on Arduino projects.
-- **Design mindset:** Thoughtful UX, responsive interfaces, and attention to detail.
-
-### Stack & tools
-
-| Area | Technologies |
-| :--- | :--- |
-| **Frontend** | React · Next.js · Vue.js 3 · TypeScript · JavaScript · Inertia.js |
-| **Backend & APIs** | PHP · Laravel · CodeIgniter · Node.js · Express.js · REST APIs |
-| **Mobile** | React Native · Expo · Flutter · NativePHP |
-| **Data & storage** | PostgreSQL · MySQL · MongoDB · Redis · Firebase · SQL Server |
-| **AI integrations** | OpenAI API · Anthropic Claude API · AI SDK · AI agents · RAG · MCP |
-| **Data & analytics** | Python · Pandas · NumPy · Power BI |
-| **Delivery & design** | Git · Docker · Figma · Photoshop · Illustrator |
-| **CMS & commerce** | WordPress · WooCommerce · PrestaShop |
-
-<p>
-<img alt="Laravel" src="https://img.shields.io/badge/Laravel-161B22?style=flat-square&logo=laravel&logoColor=BEF264" />
-<img alt="React" src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=BEF264" />
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=BEF264" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=BEF264" />
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=BEF264" />
-<img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=BEF264" />
-<img alt="Figma" src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=BEF264" />
-</p>
-
-### What I build
-
-**Web & SaaS** — Business applications, dashboards, e-commerce platforms, and APIs.
-
-**Mobile** — Cross-platform experiences with React Native and Expo.
-
-**AI & data** — AI-powered features, workflow automation, and data analysis.
-
-### GitHub activity
-
-<div align="center">
-
-<img width="100%" alt="GitHub stats, languages and contribution calendar with uniform spacing" src="./assets/github-cards.svg" />
-
-<sub>Contribution calendar updates daily from GitHub. Language usage reflects repositories, not proficiency.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-**Have a product in mind? Let's connect.**
+I build web applications, mobile experiences, and AI integrations. Based in Rabat, Morocco, with 8+ years of experience building digital products.
 
 [Portfolio](https://zakariabelrhali.com) · [LinkedIn](https://www.linkedin.com/in/zakaria-belrhali/)
 
-<sub>Code with purpose. Design with care.</sub>
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile-banner-motion.svg">
+  <img width="100%" src="./assets/profile-banner.svg" alt="">
+</picture>
 
-</div>
+## Selected work
+
+**CreaSouk** is a multi-vendor e-commerce SaaS platform I built with catalog, order, customer, and online payment features.
+
+At **Dial Technologies**, I work as a Senior Full Stack Developer, contributing to backend development, technical decisions, and application improvements.
+
+## What I work with
+
+- **Web & SaaS** · Laravel, PHP, React, Next.js, TypeScript, and PostgreSQL
+- **Mobile** · React Native and Expo
+- **AI & data** · OpenAI API, Anthropic Claude API, AI SDK, Python, RAG, and MCP
+- **Delivery & design** · Git, Docker, Figma, and Photoshop
+
+<details>
+<summary>More tools and platforms</summary>
+
+- **Frontend** · Vue.js 3, JavaScript, and Inertia.js
+- **Backend & APIs** · CodeIgniter, Node.js, Express.js, and REST APIs
+- **Mobile** · Flutter and NativePHP
+- **Data** · MySQL, MongoDB, Redis, Firebase, SQL Server, Pandas, NumPy, and Power BI
+- **Design** · Illustrator
+- **CMS & commerce** · WordPress, WooCommerce, and PrestaShop
+
+</details>
+
+## Education & interests
+
+**Computer Engineering & Artificial Intelligence (G2IA)** · Université Ibn Tofail, 2025-2026
+
+I explore AI agents, RAG, MCP, practical automation, and hands-on Arduino projects.
+
+## GitHub activity
+
+[![GitHub stats, most-used repository languages, and contribution calendar](./assets/github-cards.svg)](./assets/github-cards.svg)
+
+<sub>The contribution calendar refreshes daily. Language usage reflects the code in my repositories.</sub>
