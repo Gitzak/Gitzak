@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288">
   <style>
-    svg { --ground: #0d1117; --panel: #121b1a; --border: #39483e; --grid: #304137; --trace: #607768; --accent: #bef264; }
+    svg { --ground: #0d1117; --panel: #121b1a; --border: #39483e; --grid: #304137; --trace: #607768; --accent: #bef264; --ink: #f0f6fc; }
     @media (prefers-color-scheme: light) {
-      svg { --ground: #f6f8fa; --panel: #edf2e8; --border: #a7b4a8; --grid: #c8d3c5; --trace: #657c6b; --accent: #42670a; }
+      svg { --ground: #f6f8fa; --panel: #edf2e8; --border: #a7b4a8; --grid: #c8d3c5; --trace: #657c6b; --accent: #42670a; --ink: #1f2328; }
     }
     .pulse { opacity: 0; stroke-dasharray: 8 92; }
     @media (prefers-reduced-motion: no-preference) {
@@ -26,37 +26,45 @@
   </defs>
 
   <rect x="1" y="1" width="958" height="286" rx="23" fill="url(#surface)" stroke="var(--border)" stroke-width="2"/>
-  <rect x="16" y="16" width="928" height="256" rx="14" fill="url(#grid)"/>
+  <rect x="411" y="16" width="533" height="256" rx="14" fill="url(#grid)"/>
   <path d="M28 51V28H51 M909 28H932V51 M28 237V260H51 M909 260H932V237" fill="none" stroke="var(--trace)" stroke-width="1.5"/>
-  <path d="M64 144H896 M480 24V264" fill="none" stroke="var(--grid)" stroke-dasharray="4 6"/>
+  <path d="M410 28V260" fill="none" stroke="var(--border)"/>
+  <text x="56" y="88" fill="var(--accent)" font-family="Consolas, monospace" font-size="28">&gt; cat me.json</text>
+  <text x="51" y="172" fill="var(--ink)" font-family="system-ui, sans-serif" font-size="96" font-weight="750" letter-spacing="-4">gitzak</text>
+  <path d="M56 204H370" fill="none" stroke="var(--trace)"/>
+  <text x="56" y="237" fill="var(--accent)" font-family="Consolas, monospace" font-size="25">WEB / DESIGN / AI</text>
 
-  <g fill="none" stroke="var(--trace)" stroke-width="1.7">
-    <path id="signal-a" pathLength="100" d="M96 72H186C246 72 248 106 307 106H374L438 144H522L586 106H653C712 106 714 72 774 72H864"/>
-    <path id="signal-b" pathLength="100" d="M96 216H186C246 216 248 182 307 182H374L438 144H522L586 182H653C712 182 714 216 774 216H864"/>
-    <path d="M110 119H207C248 119 256 144 301 144H370L416 174H544L590 144H659C704 144 712 119 753 119H850"/>
-    <path d="M110 169H207C248 169 256 144 301 144H370L416 114H544L590 144H659C704 144 712 169 753 169H850"/>
-    <path d="M307 106L370 144L307 182 M653 106L590 144L653 182"/>
-    <path d="M374 106L429 57H531L586 106 M374 182L429 231H531L586 182" opacity=".65"/>
-  </g>
+  <g transform="translate(435 38) scale(.54 .74)">
+    <path d="M64 144H896 M480 24V264" fill="none" stroke="var(--grid)" stroke-dasharray="4 6"/>
 
-  <g fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round">
-    <use href="#signal-a" class="pulse"/>
-    <use href="#signal-b" class="pulse pulse-delayed"/>
-  </g>
-  <g fill="var(--ground)" stroke="var(--accent)" stroke-width="2">
-    <circle cx="96" cy="72" r="5"/><circle cx="96" cy="216" r="5"/>
-    <circle cx="307" cy="106" r="5"/><circle cx="307" cy="182" r="5"/>
-    <circle cx="653" cy="106" r="5"/><circle cx="653" cy="182" r="5"/>
-    <circle cx="864" cy="72" r="5"/><circle cx="864" cy="216" r="5"/>
-  </g>
-  <g fill="var(--accent)" opacity=".75">
-    <circle cx="110" cy="119" r="2.5"/><circle cx="110" cy="169" r="2.5"/>
-    <circle cx="850" cy="119" r="2.5"/><circle cx="850" cy="169" r="2.5"/>
-    <circle cx="429" cy="57" r="3"/><circle cx="531" cy="57" r="3"/>
-    <circle cx="429" cy="231" r="3"/><circle cx="531" cy="231" r="3"/>
-  </g>
+    <g fill="none" stroke="var(--trace)" stroke-width="1.7">
+      <path id="signal-a" pathLength="100" d="M96 72H186C246 72 248 106 307 106H374L438 144H522L586 106H653C712 106 714 72 774 72H864"/>
+      <path id="signal-b" pathLength="100" d="M96 216H186C246 216 248 182 307 182H374L438 144H522L586 182H653C712 182 714 216 774 216H864"/>
+      <path d="M110 119H207C248 119 256 144 301 144H370L416 174H544L590 144H659C704 144 712 119 753 119H850"/>
+      <path d="M110 169H207C248 169 256 144 301 144H370L416 114H544L590 144H659C704 144 712 169 753 169H850"/>
+      <path d="M307 106L370 144L307 182 M653 106L590 144L653 182"/>
+      <path d="M374 106L429 57H531L586 106 M374 182L429 231H531L586 182" opacity=".65"/>
+    </g>
 
-  <path d="M480 89L535 144L480 199L425 144Z" fill="var(--ground)" stroke="var(--trace)" stroke-width="1.5"/>
-  <path d="M480 104L520 144L480 184L440 144Z" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/>
-  <path d="M472 134L462 144L472 154 M488 134L498 144L488 154 M484 131L476 157" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round">
+      <use href="#signal-a" class="pulse"/>
+      <use href="#signal-b" class="pulse pulse-delayed"/>
+    </g>
+    <g fill="var(--ground)" stroke="var(--accent)" stroke-width="2">
+      <circle cx="96" cy="72" r="5"/><circle cx="96" cy="216" r="5"/>
+      <circle cx="307" cy="106" r="5"/><circle cx="307" cy="182" r="5"/>
+      <circle cx="653" cy="106" r="5"/><circle cx="653" cy="182" r="5"/>
+      <circle cx="864" cy="72" r="5"/><circle cx="864" cy="216" r="5"/>
+    </g>
+    <g fill="var(--accent)" opacity=".75">
+      <circle cx="110" cy="119" r="2.5"/><circle cx="110" cy="169" r="2.5"/>
+      <circle cx="850" cy="119" r="2.5"/><circle cx="850" cy="169" r="2.5"/>
+      <circle cx="429" cy="57" r="3"/><circle cx="531" cy="57" r="3"/>
+      <circle cx="429" cy="231" r="3"/><circle cx="531" cy="231" r="3"/>
+    </g>
+
+    <path d="M480 89L535 144L480 199L425 144Z" fill="var(--ground)" stroke="var(--trace)" stroke-width="1.5"/>
+    <path d="M480 104L520 144L480 184L440 144Z" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/>
+    <path d="M472 134L462 144L472 154 M488 134L498 144L488 154 M484 131L476 157" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>
